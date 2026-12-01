@@ -27,7 +27,7 @@ di Les Chambres d'Or tramite Metricool.
 | `foto/dettagli/` | dettagli, arredi, oggetti, luce |
 | `foto/bagni/` | bagni |
 | `foto/INDICE.csv` | elenco delle foto con descrizione, note (cosa evitare) e ultimo uso |
-| `template/` | modelli delle grafiche: `render.py` (caroselli 4:5), `reel.py` (Reel 9:16 con le foto dell'archivio), font Cormorant Garamond e Jost (licenza OFL) |
+| `template/` | modelli delle grafiche: `render.py` (caroselli 4:5), `reel.py` (prova di Reel 9:16, non approvata), font Cormorant Garamond e Jost (licenza OFL) |
 | `foto/roma/` | quartiere e città |
 | `grafiche/` | illustrazioni e grafiche già pronte da pubblicare |
 | `BRAND.md` | regole di comunicazione: tono, lingue, stile, cosa non pubblicare |
