@@ -21,9 +21,11 @@ Quote riviste il 01/12/2026 (Roma da 30% a 35%, famiglia da 25% a 20%): i post s
 raggiunto più persone di quelli sulla struttura. Da verificare a fine dicembre.
 
 ## Formato (dal 01/12/2026)
-- Dei 2 post a settimana, **1 è un Reel** (8–15 secondi, verticale 9:16) e 1 è un carosello.
+- Dei 2 post a settimana, **1 è un Reel** (12–18 secondi, verticale 9:16) e 1 è un carosello.
 - Finché non ci sono i video di Cesare, il Reel si monta con le **foto vere dell'archivio** (movimento lento
-  di zoom/scorrimento, 4–6 foto, testo EN poi IT come nei caroselli). Niente immagini inventate.
+  di zoom/scorrimento, 4–5 foto, testo EN poi IT come nei caroselli). Niente immagini inventate.
+  Si crea con `python3 template/reel.py <file.json>` (istruzioni in cima al file): copertina con logo e titolo,
+  una frase EN + IT per foto, scheda finale "5 minutes from the Vatican". Approvato da Valerio il 01/12/2026.
 - Contenuti da salvare: almeno un post al mese con informazioni pratiche utili davvero
   (es. come arrivare al Vaticano a piedi, cosa vedere in un giorno a piedi da Prati), solo fatti verificati.
 
