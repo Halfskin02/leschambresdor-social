@@ -71,6 +71,7 @@ raggiunto più persone di quelli sulla struttura. Da verificare a fine dicembre.
 
 ## In attesa
 - 02/12/2026 — **Pubblicazione ferma**: l'attività settimanale è sospesa su richiesta di Valerio (i post sembrano tutti uguali: stessa grafica e foto simili tra loro; delle 55 foto ne sono uscite 15, le altre sono interni molto simili). Riparte solo quando la famiglia decide il nuovo stile e ci sono foto/video nuovi.
+- 03/12/2026 — Bozza pronta, non programmata: carosello eventi "Christmas at St. Peter's" (`grafiche/2026-12-06-eventi-natale-san-pietro-*.jpg`), con la nuova foto di Piazza San Pietro e il logo su ogni slide. Va pubblicato entro domenica 6/12 (l'albero si accende lunedì 7 alle 17:30) solo se Valerio fa ripartire la pubblicazione.
 - Riprese di foto e video con Cesare (lista nel piano). Finché non ci sono, i post usano solo l'archivio foto/.
   Priorità (01/12/2026): brevi video verticali (10–20 s) del percorso a piedi fino a San Pietro, della strada e dell'ingresso,
   dell'apertura della porta di una camera; foto della suite e di Prati/Vaticano di giorno.

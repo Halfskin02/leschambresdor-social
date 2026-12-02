@@ -1,0 +1,36 @@
+{
+  "nome": "2026-12-06-eventi-natale-san-pietro",
+  "slide": [
+    {
+      "tipo": "copertina",
+      "foto": "foto/roma/vaticano-piazza-san-pietro-alba-01.jpg",
+      "posizione": "50% 65%",
+      "titolo": "Christmas at St. Peter's",
+      "sottotitolo": "Natale a San Pietro, a 5 minuti da noi."
+    },
+    {
+      "tipo": "interna",
+      "foto": "foto/dettagli/lampadario-cristallo-01.jpg",
+      "posizione": "50% 50%",
+      "titolo": "Monday 7 December",
+      "testo_en": "5:30 pm: the tree in St. Peter's Square lights up and the nativity scene opens. Both stay until 10 January.",
+      "testo_it": "Alle 17:30 si accende l'albero in Piazza San Pietro e si inaugura il presepe. Restano fino al 10 gennaio."
+    },
+    {
+      "tipo": "interna",
+      "foto": "foto/camere/camera-letto-penombra-01.jpg",
+      "posizione": "55% 50%",
+      "titolo": "24 & 25 December",
+      "testo_en": "Christmas Eve, 10 pm: the Pope's Mass in the Basilica. Christmas Day at noon: the Urbi et Orbi blessing.",
+      "testo_it": "La sera del 24 alle 22 la Messa del Papa in Basilica. Il 25 a mezzogiorno la benedizione Urbi et Orbi."
+    },
+    {
+      "tipo": "interna",
+      "foto": "foto/camere/camera-letto-lampada-poltrona-01.jpg",
+      "posizione": "40% 50%",
+      "titolo": "Then, back home",
+      "testo_en": "After the square, your warm room is 5 minutes away on foot.",
+      "testo_it": "Dopo la piazza, la tua camera calda è a 5 minuti a piedi."
+    }
+  ]
+}

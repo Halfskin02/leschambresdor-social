@@ -43,6 +43,9 @@ body{{margin:0}}
   align-items:center;justify-content:center;text-align:center;background:rgba(250,246,239,0.58)}}
 .banda .n{{font-weight:500;font-size:22px;letter-spacing:.3em;margin-left:.3em;color:#2B1D13;margin-top:14px}}
 .banda .r{{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:25px;letter-spacing:.05em;color:#2B1D13;margin-top:4px}}
+.mini{{position:absolute;left:0;top:44px;width:1080px;height:112px;display:flex;align-items:center;justify-content:center;
+  gap:18px;background:rgba(250,246,239,0.58)}}
+.mini .n{{font-weight:500;font-size:20px;letter-spacing:.3em;margin-left:.3em;color:#2B1D13}}
 .scuro{{position:absolute;left:0;bottom:0;width:1080px;background:linear-gradient(0deg,rgba(34,25,17,.80) 0%,rgba(34,25,17,.5) 55%,rgba(34,25,17,0) 100%)}}
 .giu{{position:absolute;left:110px;bottom:84px;width:860px;display:flex;flex-direction:column;align-items:center;text-align:center}}
 .tit{{display:flex;align-items:baseline;gap:16px;font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.05;color:#FAF6EF}}
@@ -65,7 +68,9 @@ def slide_html(s):
 <div class="scuro" style="height:520px"></div>
 <div class="giu" style="left:0;width:1080px"><div class="tit" style="font-size:78px">{esc(s['titolo'])}{HEART}</div>
 <div class="it" style="font-size:40px;margin-top:10px">{esc(s.get('sottotitolo'))}</div></div></div>"""
+    # Logo su ogni slide (Valerio, 03/12/2026): fascia più bassa, logo e nome sulla stessa riga
     return f"""<div class="p"><img class="f" src="{foto}" style="object-position:{pos}">
+<div class="mini"><img src="{LOGO.as_uri()}" style="width:46px;height:50px"><div class="n">LES CHAMBRES D'OR</div></div>
 <div class="scuro" style="height:640px"></div>
 <div class="giu"><div class="tit" style="font-size:84px">{esc(s['titolo'])}{HEART}</div>
 <div class="en">{esc(s.get('testo_en'))}</div>

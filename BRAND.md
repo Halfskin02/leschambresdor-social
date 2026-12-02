@@ -24,6 +24,7 @@ Se una regola cambia, si cambia qui.
 Il modello pronto è `template/render.py`: usarlo sempre, così ogni post resta uguale. Le regole:
 - Formato Instagram **4:5 (1080×1350)**. Foto **a tutto schermo**: niente cornici, niente angoli decorativi, niente spazio bianco attorno.
 - **In alto**: logo scuro + "LES CHAMBRES D'OR" + riga sotto il nome, in marrone scuro (#2B1D13), su una **fascia orizzontale semitrasparente uniforme** (crema al 58%) dietro al logo.
+- **Logo su ogni slide** (Valerio, 03/12/2026): non solo sulla copertina. Nelle slide interne c'è una fascia più bassa (stessa crema al 58%) con logo scuro e "LES CHAMBRES D'OR" sulla stessa riga; `template/render.py` lo fa da solo.
 - **Mai sfumature bianche** sulla foto (per Valerio "orribili"). L'unica sfumatura ammessa è quella scura in basso, dietro il testo.
 - **In basso**: titolo in bianco (Cormorant Garamond), riga italiana in corsivo giallo chiaro (#E8D5A3), **cuoricino dorato** allineato alla base dell'ultima parola del titolo.
 - Formato preferito: **carosello** — copertina (titolo EN + riga IT) e 1–3 slide interne, ognuna con una **foto diversa** e un breve testo prima in inglese poi in italiano.
@@ -54,6 +55,11 @@ Il modello pronto è `template/render.py`: usarlo sempre, così ogni post resta 
 - Angolo di benvenuto in ogni camera: acqua, caffè, tè, minibar.
 - Dettagli e atmosfera della struttura.
 - Roma e il quartiere: consigli, scorci, cose da fare.
+
+## Eventi (Valerio, 03/12/2026)
+- Oltre ai 4 temi si fanno anche post su **eventi a Roma**, meglio se vicini a noi (Vaticano, Prati), dentro il tema "Prati e Roma a piedi".
+- Date e orari solo da fonti ufficiali (es. vaticanstate.va, vaticannews.va, comune) e verificati prima di scrivere; il post esce qualche giorno prima dell'evento.
+- Il testo descrive l'evento, la foto non deve far credere di mostrarlo se non lo mostra.
 
 ## Cadenza
 - **2 post a settimana** (massimo assoluto 4; piano gratuito Metricool: 20 post al mese).
