@@ -70,6 +70,7 @@ raggiunto più persone di quelli sulla struttura. Da verificare a fine dicembre.
   proprio persone interessate a Prati. Da scegliere con la famiglia; niente nomi senza il loro accordo.
 
 ## In attesa
+- 02/12/2026 — **Pubblicazione ferma**: l'attività settimanale è sospesa su richiesta di Valerio (i post sembrano tutti uguali, archivio foto quasi esaurito). Riparte solo quando la famiglia decide il nuovo stile e ci sono foto/video nuovi.
 - Riprese di foto e video con Cesare (lista nel piano). Finché non ci sono, i post usano solo l'archivio foto/.
   Priorità (01/12/2026): brevi video verticali (10–20 s) del percorso a piedi fino a San Pietro, della strada e dell'ingresso,
   dell'apertura della porta di una camera; foto della suite e di Prati/Vaticano di giorno.
